@@ -48,6 +48,16 @@ Connect and synchronize data between multiple Salesforce orgs. For example, crea
 update an object in one Salesforce org and sync the changes to another Salesforce org. 
 For more information, refer to the https://trailhead.salesforce.com/content/learn/modules/data-sync-between-orgs-with-mulesoft-composer[Automation Between Orgs with MuleSoft Composer^] Trailhead module. 
 
+== When to Use Composer
+
+Composer is an event-driven automation tool that processes data one record at a time.
+
+IMPORTANT: Composer isn't an extract, transform, and load (ETL) tool or a bulk data migration tool.
+
+Composer doesn't use bulk or batch APIs, so each record sends its own API request to the connected system. High record volumes can reach the API limits of that system and cause errors such as `REQUEST_LIMIT_EXCEEDED`.
+
+Composer isn't designed for sustained high-volume sync, such as syncing tens of thousands of records every few minutes. For these use cases, use a tool built for high-volume data integration, such as Anypoint Platform.
+
 == Steps To Create a Flow
 
 To create a functioning, real-time integration in Composer, you don't need coding experience.
